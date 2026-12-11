@@ -16,3 +16,4 @@ develop the bootloader:
 7.copy the kernel of core from Nand Flash to SDRAM.
 8.set parameters given to kernel.
 9.run kernel.
+
